@@ -22,13 +22,6 @@
       "plan": "premium_full"
     },
     {
-      "token": "LILIANA-001",
-      "device_id": "5d5399b7c5af7b76ef6caa49cb54c2053746d0bed46da6572d25333c3222b229",
-      "expires": "2026-12-15",
-      "active": false,
-      "plan": "PRUEBA"
-    },
-    {
       "token": "JONATHAN",
       "device_id": "07c0f6124387a997dfb6a3dd308858aec2ce984ad427072bcfac143b6d3db468",
       "expires": "2027-04-13",
@@ -91,13 +84,6 @@
       "active": true,
       "plan": "PRUEBA"
      },
-    {
-      "token": "GABY40203",
-      "device_id": "",
-      "expires": "2026-12-15",
-      "active": false,
-      "plan": "PRUEBA"
-    }, 
     {
       "token": "PAULA_001",
       "device_id": "",
